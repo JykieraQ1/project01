@@ -1,0 +1,56 @@
+
+/* General body styles */
+
+.body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    margin: 0; 
+    padding: 0; 
+    background-color: #f4f4f4; 
+}
+
+
+/* Styles for candidate cards */
+
+.candidate{ 
+    border: 1px solid #ccc; 
+    padding: 10px; 
+    margin: 10px;
+    width: 200px;
+    text-align: center; 
+    display: inline-block; 
+}
+
+/* Resizing images and styling */
+.candidate img { 
+    width: 150px; 
+    height: auto; 
+    border-radius: 5px;  
+}
+
+/* Party color coding */
+.party-democrat { color: #0066ff; }
+.party-republican { color: #ff0000; }
+.party-other {color:#ffcc00}
+
+/* Headings */
+.candidate h3 {
+    margin: 10px 0 5px 0; 
+}
+
+#about {
+   color: black;
+    padding: 10px; 
+    background-color: #e2e2e2; 
+    border-radius: 5px; 
+}
+/* Footer styles */
+
+#footer a{
+    color: #0066ff;
+    text-decoration: none;
+}
+#footer a:hover {
+    text-decoration: underline;
+}
